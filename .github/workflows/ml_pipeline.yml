@@ -1,0 +1,37 @@
+name: ML Pipeline
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  run-ml-pipeline:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+        
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+          
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+        
+      - name: Generate dataset
+        run: python generate_data.py
+        
+      - name: Preprocess data
+        run: python preprocess.py
+        
+      - name: Train model
+        run: python train_model.py
+        
+      - name: Upload confusion matrix
+        uses: actions/upload-artifact@v3
+        with:
+          name: confusion-matrix
+          path: confusion_matrix.png
