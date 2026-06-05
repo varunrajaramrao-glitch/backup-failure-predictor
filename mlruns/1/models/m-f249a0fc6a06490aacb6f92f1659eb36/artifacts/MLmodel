@@ -1,0 +1,23 @@
+artifact_path: file:C:/Projects/backup_failure_predictor/mlruns/1/models/m-f249a0fc6a06490aacb6f92f1659eb36/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.13
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.13.0
+model_id: m-f249a0fc6a06490aacb6f92f1659eb36
+model_size_bytes: 1301934
+model_uuid: m-f249a0fc6a06490aacb6f92f1659eb36
+prompts: null
+run_id: 20100579a78042c09cbbc0ed0ec3193f
+utc_time_created: '2026-06-05 12:22:34.705694'
