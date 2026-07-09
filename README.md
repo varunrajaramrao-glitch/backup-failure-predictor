@@ -1,5 +1,8 @@
 # Backup Failure Predictor
 
+[![ML Pipeline](https://github.com/varunrajaramrao-glitch/backup-failure-predictor/actions/workflows/ml_pipeline.yml/badge.svg)](https://github.com/varunrajaramrao-glitch/backup-failure-predictor/actions/workflows/ml_pipeline.yml)
+
+
 Production systems cannot wait for backup failures. Backup is one of the most important steps in data security and maintenance. So I built a prediction model that takes into account backup job parameters and predicts if a backup will fail in the next run. This helps backup admins be proactive and take necessary actions to prevent failures — rather than waking up at midnight to debug a critical backup failure.
 
 ## The ML Pipeline
